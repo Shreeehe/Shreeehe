@@ -2,7 +2,7 @@
 
 I'm an AI/ML Engineer & Data Analyst based in Bengaluru, working across LLM systems, multi-agent architectures, data pipelines, and automation. 
 
-Meow
+(meow)
 ### 📫 Find me elsewhere
 
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://shreeehe.github.io/My-Portfolio/)
