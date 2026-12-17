@@ -1,6 +1,6 @@
 # Hey, I'm Shrinath 👋
 
-I'm an AI/ML Engineer & Data Analyst based in Bengaluru, working across LLM systems, multi-agent architectures, data pipelines, and automation. 
+i'm an ml engineer & data analyst based in bengaluru, working across llms, multi-agent architectures, data pipelines, and automation. 
 
 (meow)
 ### 📫 Find me elsewhere
